@@ -6,6 +6,7 @@ I build practical tools and offer focused trial projects. You can inspect the wo
 
 - [Free SRT structure checker](https://jackjordan.github.io/srt-structure-checker/) — runs in your browser. It flags numbering, timestamp, overlap, empty cue and long-gap issues in an existing SRT file. It also shows a simple Chinese reading-speed review flag. It does not listen to audio, transcribe, translate or guarantee subtitle compliance. [Source code](https://github.com/jackjordan/srt-structure-checker).
 - [中文 SRT 自检与短片字幕试单说明](https://jackjordan.github.io/srt-structure-checker/zh.html) — free checker plus a scoped inquiry for existing Chinese subtitles, with a trial price reference and clear limits.
+- [Original game dialogue SRT sample](https://github.com/jackjordan/srt-structure-checker/tree/main/samples/game-localization) — six fictional English/Chinese cues showing structure and terminology checks. It is a demo without source audio, game footage or paid-client experience.
 
 ## Scoped services
 
